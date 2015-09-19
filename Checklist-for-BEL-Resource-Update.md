@@ -7,5 +7,9 @@
 4. Run [gene_scaffolding.py](https://github.com/OpenBEL/resource-generator/blob/master/gene_scaffolding.py) to generate gene scaffolding resource document
     * Requires HGNC, MGI, and RGD _.belns_ files from gp_baseline run (1)
     * Output file header points to [testing](http://resource.belframework.org/belframework/testing/) namespaces in header
-  
+    * Generate _.xbel_ version from output using BEL Framework Document Converter - File is too large to commit to GitHub!
+5. Run [orthology.py](https://github.com/OpenBEL/resource-generator/blob/master/orthology.py) to generate _gene-orthology.bel_ document
+    * requires pickeled data objects from gp_baseline run (1)
+6. Upgrade [named-complexes.bel](https://github.com/OpenBEL/openbel-framework-resources/blob/latest/resource/named-complexes.bel)
+    * use _change_log.json_ (2) and _[bel.rb](https://github.com/OpenBEL/bel.rb) upgrade_ to update existing .bel document to new namespace version
 
