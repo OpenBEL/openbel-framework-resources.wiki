@@ -22,7 +22,7 @@
 9. Update the [bel framework index](https://github.com/OpenBEL/openbel-framework-resources/blob/latest/index.xml) as needed
 10. Push all updated files to testing branch, mirror
 11. Check compilation of upgraded sample knowledge with new resources
-12. Create release notes (new namespaces, any other significant changes), publicize on [openbel-discuss](https://groups.google.com/forum/#!forum/openbel-discuss)
-    * Push all namespaces, annotations
-
+12. Update _testing_ to _latest-release_
+13. Create release notes (new namespaces, any other significant changes), publicize on [openbel-discuss](https://groups.google.com/forum/#!forum/openbel-discuss)
+    
 
